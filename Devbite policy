@@ -1,5 +1,5 @@
 Privacy Policy
-Last updated · 13 August 2026
+Last updated · 2 January 2027
 
 DevBite is a cake ordering and delivery app. This page explains what information we collect when you use it, why we collect it, who we share it with, and how you can control or delete it. We've tried to write it in plain language rather than dense legal boilerplate.
 
@@ -46,6 +46,12 @@ If you choose to use the "share with a contact" feature, we access your contacts
 Social feed content
 Photos, captions, and comments you choose to post to DevBite's social feed are visible to other users of the app.
 
+Optional DevBite AI workspace
+If you choose to use the in-app assistant, DevBite processes your cake-related prompts, selected catalogue information, and account-authorized order or business information to provide answers and draft actions. The workspace can retain your conversation history and preferences with your account so you can continue later. Before model-assisted chat, we explain the external AI service and ask for permission. Common private details are screened; do not enter passwords, private contact information, delivery addresses, or other sensitive details in AI prompts. Enter order delivery details in the normal review form instead. You can decline or withdraw permission for in-app model-assisted requests without losing access to normal cake ordering and catalogue features.
+
+Optional Tiny Bakery game
+The game uses on-device motion controls when enabled, and downloads game content over HTTPS. Optional multiplayer may use your chosen player name, game installation identifier, match activity or scores, and connection information to run the game and display results. Mosquito Hunt practice runs without a multiplayer connection; local-network rooms exchange gameplay state directly with players you choose on the same network. Other online modes may communicate with DevBite's game service. Choose a nickname rather than entering personal contact information. The app does not upload your raw motion-sensor readings for advertising or analytics.
+
 Device & notifications
 A push-notification token so we can tell you about order updates, and basic technical data (app version, device type) needed to keep the app running correctly.
 
@@ -66,6 +72,8 @@ DevBite is built on the following infrastructure providers, who process data on 
 Google Firebase — authentication, our database (order, account, and cake data), file storage (photos), and push notifications.
 Google Sign-In and Sign in with Apple — used only if you choose those sign-in options; we receive your name, email, and profile photo from whichever you pick.
 Google Maps — used to display delivery locations and routes on a map.
+Anthropic — processes screened AI requests and relevant account-authorized or public catalogue facts for the optional DevBite AI assistant after the applicable consent. See Anthropic's privacy information at https://www.anthropic.com/legal/privacy. DevBite does not use AI workspace prompts for advertising profiles. For the separate WhatsApp assistant, see the Devbite AI WhatsApp privacy notice at https://github.com/Codemate23Aki/devbitepolicy/blob/main/Devbite-AI-WhatsApp-Privacy.md.
+DevBite game content and multiplayer service — provides the optional game's downloadable assets, connection and match functionality. Local-network play communicates with the selected peers instead of using public matchmaking for Mosquito Hunt.
 These providers may process data outside your home country as part of operating their global infrastructure.
 
 04
@@ -79,7 +87,7 @@ We do not sell your personal information to third parties, and we do not share i
 
 05
 Data retention
-We keep your account and order information for as long as your account is active, so you can view your order history and re-order easily. If you stop using DevBite without deleting your account, we retain your data in case you return, and delete it if you close your account as described below.
+We keep your account and order information for as long as your account is active, so you can view your order history and re-order easily. AI workspace history is retained to support conversation continuity; use the workspace's clear-history controls or request deletion. Game service connection and match records are retained as needed for gameplay, service security, and any closed event standings; contact us to request removal of personal game information. If you stop using DevBite without deleting your account, we retain your data in case you return, and delete it if you close your account as described below.
 
 06
 Deleting your account
@@ -95,6 +103,7 @@ DevBite is not directed at children, and we do not knowingly collect personal in
 Your rights and choices
 Access & correction — update your name and phone number any time from your profile.
 Deletion — delete your account and data at any time in-app (see above), or by emailing us.
+AI — decline or withdraw permission in the assistant; normal ordering remains available. You may also request deletion of personal AI and game information through the contact below.
 Notifications — control push notification permissions from your device's system settings.
 Location, camera, contacts — these are optional and only used when you take the specific action that needs them; you can decline or revoke access in your device's system settings at any time.
 09
